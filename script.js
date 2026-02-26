@@ -11,14 +11,8 @@ document.addEventListener('DOMContentLoaded', function () {
         const config = window.CONFIG || {};
         const whatsappNumber = config.whatsappPrimary || '5215512345678';
 
-        // CTA Hero
-        const ctaHero = document.getElementById('ctaHero');
-        if (ctaHero) {
-            const mensaje = encodeURIComponent(config.mensajeHero || 'Hola! Quiero mi pallet hoy mismo');
-            ctaHero.href = `https://wa.me/${whatsappNumber}?text=${mensaje}`;
-            ctaHero.target = '_blank';
-            ctaHero.rel = 'noopener noreferrer';
-        }
+        // CTA Hero - (Eliminado: ahora apunta directamente a #videos en el HTML)
+
 
         // CTA Ofertas individuales
         const ctaOferta1 = document.getElementById('ctaOferta1');
@@ -80,6 +74,8 @@ document.addEventListener('DOMContentLoaded', function () {
             ctaFloating.rel = 'noopener noreferrer';
         }
 
+
+
         // Configurar todos los botones con clase .cta-whatsapp sin ID específico
         document.querySelectorAll('.cta-whatsapp').forEach(button => {
             if (!button.id) {
@@ -88,6 +84,24 @@ document.addEventListener('DOMContentLoaded', function () {
                 button.target = '_blank';
                 button.rel = 'noopener noreferrer';
             }
+        });
+
+        // CTA Mercado Pago (Fallback a WhatsApp si no hay link real)
+        document.querySelectorAll('.cta-mercadopago').forEach(button => {
+            button.addEventListener('click', function (e) {
+                // Si el href es #, usamos el fallback
+                if (this.getAttribute('href') === '#') {
+                    e.preventDefault();
+                    // Buscar el título del producto en la tarjeta
+                    const card = this.closest('.video-card-body');
+                    const title = card ? card.querySelector('.video-title').textContent : 'un pallet';
+
+                    const mensaje = encodeURIComponent(`Hola Edwin! Quiero el link de pago de Mercado Pago para: ${title}`);
+                    const url = `https://wa.me/${whatsappNumber}?text=${mensaje}`;
+
+                    window.open(url, '_blank');
+                }
+            });
         });
     }
 
@@ -335,6 +349,29 @@ document.addEventListener('DOMContentLoaded', function () {
         console.log('📱 Dispositivo:', isMobile ? 'Mobile' : 'Desktop');
         console.log('🖥️ Viewport:', window.innerWidth + 'x' + window.innerHeight);
     }
+
+    // ==========================================
+    // TESTIMONIALS VERTICAL SLIDER (INFINITE)
+    // ==========================================
+    function setupTestimonials() {
+        const track = document.getElementById('testimonialsTrack');
+        if (!track) return;
+
+        // Duplicar el contenido para el efecto infinito
+        const cards = track.innerHTML;
+        track.innerHTML = cards + cards;
+
+        // Pausar animación al pasar el mouse
+        track.addEventListener('mouseenter', () => {
+            track.style.animationPlayState = 'paused';
+        });
+
+        track.addEventListener('mouseleave', () => {
+            track.style.animationPlayState = 'running';
+        });
+    }
+
+    setupTestimonials();
 
 });
 

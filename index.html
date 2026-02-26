@@ -1,86 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pallets Premium - Tu puerta directa a la mercancía de Estados Unidos</title>
-    <meta name="description" content="Pallets Premium conecta tu negocio con mercancía de calidad desde Estados Unidos. Ropa nueva con etiqueta, marcas premium y envíos a todo México.">
+    <meta name="description"
+        content="Pallets Premium conecta tu negocio con mercancía de calidad desde Estados Unidos. Ropa nueva con etiqueta, marcas premium y envíos a todo México.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
     <!-- Variables de configuración para WhatsApp y contacto -->
     <script>
         // CONFIGURACIÓN: Cambia estos valores según tus necesidades
-    window.CONFIG = {
-        // Números de WhatsApp (formato: código país + número sin espacios ni guiones)
-        whatsappPrimary: '5216643191946', // ✅ Edwin
-        whatsappSecondary: '5216643191946', // mismo número por ahora
-        
-        // Mensajes predeterminados para WhatsApp (Edwin)
-        mensajeHero: 'Hola Edwin! Quiero mi pallet hoy mismo 🔥',
-        mensajeOferta: 'Hola Edwin! Me interesa conocer las ofertas de pallets',
-        mensajeCierre: 'Hola Edwin! Quiero empezar a ganar con Pallets Premium',
-        
-        // URLs de las imágenes
-        logoUrl: 'https://i.imgur.com/xe2UhPi.png', // ✅ Logo
-        imagenFondoHero: 'https://i.imgur.com/KbVfjWW.jpg', // ✅ Fondo del hero desde Imgur
-        producto1: 'https://i.imgur.com/WjYeJf3.jpg', // ✅ Imagen de productos 1
-        producto2: 'https://i.imgur.com/wr5h3lm.jpg'  // ✅ Imagen de productos 2
-    };
-        
+        window.CONFIG = {
+            // Números de WhatsApp (formato: código país + número sin espacios ni guiones)
+            whatsappPrimary: '5216643191946', // ✅ Edwin
+            whatsappSecondary: '5216643191946', // mismo número por ahora
+
+            // Mensajes predeterminados para WhatsApp (Edwin)
+            mensajeHero: 'Hola Edwin! Quiero mi pallet hoy mismo 🔥',
+            mensajeOferta: 'Hola Edwin! Me interesa conocer las ofertas de pallets',
+            mensajeCierre: 'Hola Edwin! Quiero empezar a ganar con Pallets Premium',
+
+            // URLs de las imágenes
+            logoUrl: 'https://i.imgur.com/xe2UhPi.png', // ✅ Logo
+            imagenFondoHero: 'https://i.imgur.com/KbVfjWW.jpg', // ✅ Fondo del hero desde Imgur
+            producto1: 'https://i.imgur.com/WjYeJf3.jpg', // ✅ Imagen de productos 1
+            producto2: 'https://i.imgur.com/wr5h3lm.jpg'  // ✅ Imagen de productos 2
+        };
+
         // 💡 OPCIÓN FÁCIL: Usa CONFIGURAR_URLS.html para generar este código automáticamente
     </script>
 </head>
+
 <body>
-    
+
     <!-- SECCIÓN 1: HERO -->
     <section class="hero" id="hero">
         <!-- Fondo de imagen personalizada del hero -->
         <div class="hero-background-image"></div>
-        
+
         <!-- Overlay suave para legibilidad -->
         <div class="hero-overlay"></div>
-        
+
         <div class="container">
             <div class="hero-content">
                 <!-- Logo -->
                 <div class="logo-container">
                     <img src="" alt="Pallets Premium Logo" class="logo" id="mainLogo" loading="eager">
                 </div>
-                
+
                 <!-- Headline principal -->
                 <h1 class="hero-headline">
                     Tu puerta directa a la mercancía de Estados Unidos para vender hoy, no mañana.
                 </h1>
-                
+
                 <!-- Subheadline -->
                 <p class="hero-subheadline">
-                    Ropa, tenis, accesorios y productos nuevos con etiqueta — listos para revender, sin vueltas, sin intermediarios, sin merma.
+                    Ropa, tenis, accesorios y productos nuevos con etiqueta — listos para revender, sin vueltas, sin
+                    intermediarios, sin merma.
                 </p>
-                
+
                 <!-- Tagline -->
                 <p class="hero-tagline">
                     "Emprende con calidad. Gana con confianza. Crece con calidad"
                 </p>
-                
+
                 <!-- Subtítulo reforzado -->
                 <div class="hero-subtitle">
-                    <p><strong>Conecta directo con la abundancia de los grandes outlets de USA y convierte cada pieza en utilidad.</strong></p>
+                    <p><strong>Conecta directo con la abundancia de los grandes outlets de USA y convierte cada pieza en
+                            utilidad.</strong></p>
                     <p>Ideal para comerciantes y emprendedores que quieren resultados desde el primer día.</p>
                 </div>
-                
-                <!-- CTA Principal con WhatsApp -->
+
+                <!-- CTA Principal - Acceso a Videos -->
                 <div class="cta-container">
-                    <a href="#" class="cta-button cta-primary cta-whatsapp" id="ctaHero">
-                        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                        </svg>
-                        🔥 QUIERO MI PALLET HOY MISMO
+                    <a href="#videos" class="cta-button cta-primary">
+                        📺 VER MERCANCÍA EN ACCIÓN
                     </a>
                 </div>
-                
+
                 <!-- Indicadores de confianza -->
                 <div class="hero-trust-indicators">
                     <div class="trust-item">
@@ -98,7 +101,7 @@
                 </div>
             </div>
         </div>
-        
+
         <!-- Scroll indicator -->
         <div class="scroll-indicator">
             <span>Descubre más</span>
@@ -127,17 +130,20 @@
             <div class="pas-content animate-on-scroll">
                 <div class="pas-problema">
                     <p class="pas-text">
-                        Muchos proveedores prometen "precio", pero entregan pura ropa de baja calidad: tallas repetidas, prendas sucias, marcas sin salida y pérdidas aseguradas. Eso mata negocios, quemas tu dinero y tu reputación.<br>
+                        Muchos proveedores prometen "precio", pero entregan pura ropa de baja calidad: tallas repetidas,
+                        prendas sucias, marcas sin salida y pérdidas aseguradas. Eso mata negocios, quemas tu dinero y
+                        tu reputación.<br>
                         <strong>El cliente se te va... y la oportunidad también.</strong>
                     </p>
                 </div>
-                
+
                 <div class="pas-solucion">
                     <p class="pas-text-highlight">
                         <strong>Pallets Premium te conecta con mercancía limpia, seleccionada y real.</strong>
                     </p>
                     <p class="pas-text">
-                        Ropa nueva con etiqueta, marcas reconocidas, pedidos organizados, envíos seguros y apoyo personalizado.
+                        Ropa nueva con etiqueta, marcas reconocidas, pedidos organizados, envíos seguros y apoyo
+                        personalizado.
                     </p>
                     <p class="pas-text-bold">
                         Aquí no compras cajas: compras <strong>confianza, margen y velocidad para vender</strong>.
@@ -165,32 +171,32 @@
     <section class="section-beneficios" id="beneficios">
         <div class="container">
             <h2 class="section-title animate-on-scroll">¿Por qué elegir Pallets Premium?</h2>
-            
+
             <div class="beneficios-grid">
                 <div class="beneficio-card animate-on-scroll">
                     <div class="beneficio-icon">💰</div>
                     <h3 class="beneficio-title">Multiplica tu inversión</h3>
                     <p class="beneficio-description">Piezas de alto movimiento y marcas que se venden solas.</p>
                 </div>
-                
+
                 <div class="beneficio-card animate-on-scroll">
                     <div class="beneficio-icon">🚚</div>
                     <h3 class="beneficio-title">Envíos a todo México</h3>
                     <p class="beneficio-description">Logística clara, rápida y confiable.</p>
                 </div>
-                
+
                 <div class="beneficio-card animate-on-scroll">
                     <div class="beneficio-icon">🏷️</div>
                     <h3 class="beneficio-title">Precios de importación sin intermediarios</h3>
                     <p class="beneficio-description">Directo de USA a tu bodega o domicilio.</p>
                 </div>
-                
+
                 <div class="beneficio-card animate-on-scroll">
                     <div class="beneficio-icon">💬</div>
                     <h3 class="beneficio-title">Atención personalizada</h3>
                     <p class="beneficio-description">WhatsApp directo, asesoría real, acompañamiento al emprendedor.</p>
                 </div>
-                
+
                 <div class="beneficio-card animate-on-scroll">
                     <div class="beneficio-icon">📦</div>
                     <h3 class="beneficio-title">Opciones por pallet o por pieza</h3>
@@ -223,60 +229,278 @@
         </div>
     </section>
 
+    <!-- SECCIÓN VIDEO GALERÍA -->
+    <section class="section-videos" id="videos">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Mira nuestra mercancía en acción</h2>
+            <p class="section-subtitle animate-on-scroll">Videos reales de nuestros pallets y clientes satisfechos.</p>
+
+            <div class="video-grid">
+                <!-- 019 15 pares -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ruzEw_tnSzY?rel=0" title="15 Pares - 019"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-premium">019</span>
+                        </div>
+                        <h3 class="video-title">15 Pares Premium</h3>
+                        <div class="video-price">$16,500 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 013 DAMA COSTCO 100 piezas -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/PADxqoYIiZc?rel=0" title="Dama Costco 100 pz"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-hot">013 Dama</span>
+                        </div>
+                        <h3 class="video-title">Dama Costco - 100 Piezas</h3>
+                        <div class="video-price">$20,000 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 012 DAMA COSTCO 50 piezas -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/xSGImGxhey8?rel=0" title="Dama Costco 50 pz"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-new">012 Dama</span>
+                        </div>
+                        <h3 class="video-title">Dama Costco - 50 Piezas</h3>
+                        <div class="video-price">$11,500 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 10 Pallet Deportivo MIxto -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/LtXDhN2DwdI?rel=0" title="Deportivo Mixto 50 pz"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-premium">10 Deportivo</span>
+                        </div>
+                        <h3 class="video-title">Pallet Deportivo Mixto - 50 Piezas</h3>
+                        <div class="video-price">$20,500 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 09 Cosmético Mixto -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/E6G_2pdqNns?rel=0" title="Cosmético Mixto 450 pz"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-hot">09 Cosmético</span>
+                        </div>
+                        <h3 class="video-title">Cosmético Mixto Alta Calidad - 450 Piezas</h3>
+                        <div class="video-price">$22,369 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 08 TENIS MIX ALTA GAMA -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/BYZxnkJeSrA?rel=0" title="Tenis Mix Alta Gama"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-premium">08 Tenis</span>
+                        </div>
+                        <h3 class="video-title">Tenis Mix Alta Gama - 25 Pares</h3>
+                        <div class="video-price">$25,500 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 05 PERFUMES PREMIUM MIX -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/NWDo5DqIo5E?rel=0" title="Perfumes Premium"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-hot">05 Perfumes</span>
+                        </div>
+                        <h3 class="video-title">Perfumes Premium Mix - 50 Piezas</h3>
+                        <div class="video-price">$14,800 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 03 CAMISA HUGO -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ZxpoIOhR6Lc?rel=0" title="Camisa Hugo"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-new">03 Hugo</span>
+                        </div>
+                        <h3 class="video-title">Camisa Hugo Cuello Redondo - 25 Piezas</h3>
+                        <div class="video-price">$11,950 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+
+                <!-- 01 BOLSA DISEÑADOR -->
+                <div class="video-card animate-on-scroll">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/Y4U5X3UWGC4?rel=0" title="Bolsa Diseñador"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-card-body">
+                        <div class="video-tags">
+                            <span class="tag-premium">01 Bolsas</span>
+                        </div>
+                        <h3 class="video-title">Bolsa Diseñador - 50 Piezas</h3>
+                        <div class="video-price">$14,750 MXN</div>
+                        <a href="https://mpago.la/1YkTuey" target="_blank"
+                            class="cta-button cta-sm cta-mercadopago">Aparta Aquí</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN TESTIMONIOS (HORIZONTAL SLIDING) -->
+    <section class="section-testimonials" id="testimonios">
+        <div class="testimonials-container">
+            <h2 class="section-title animate-on-scroll">Lo que dicen nuestros clientes</h2>
+            <div class="testimonials-wrapper animate-on-scroll">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Los testimonios se duplicarán por JS para el efecto infinito -->
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h4 class="testimonial-name">Luis A. – CDMX</h4>
+                        <p class="testimonial-text">“Ideal para emprender. Excelente margen y presentación impecable.
+                            Sin duda volvería a comprar otro pallet 🙌”</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h4 class="testimonial-name">Diana R. – Puebla, Pue.</h4>
+                        <p class="testimonial-text">“Calidad que se nota. 100% auténticas y con estilo exclusivo.
+                            Perfectas para esta temporada de frío. ¡Vale totalmente la inversión! 💯”</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h4 class="testimonial-name">Carlos M. – Monterrey, N.L.</h4>
+                        <p class="testimonial-text">“La sudadera Essentials ORIGINAL está increíble. Los colores beige,
+                            gris y negra se venden solos y la comodidad es premium. ¡Mis clientes la aman! 😍”</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h3 class="testimonial-highlight">“Ideal para emprender”</h3>
+                        <p class="testimonial-text">Excelente margen y presentación impecable. Sin duda volvería a
+                            comprar otro pallet 🙌</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h3 class="testimonial-highlight">“Calidad que se nota”</h3>
+                        <p class="testimonial-text">100% auténticas y con estilo exclusivo. Perfectas para esta
+                            temporada de frío. ¡Vale totalmente la inversión! 💯</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <h3 class="testimonial-highlight">“¡Negocio redondo!”</h3>
+                        <p class="testimonial-text">100 piezas por $23,500 es una súper oportunidad. La ropa de invierno
+                            viene preciosa y de excelente calidad. Se vendió rapidísimo 🔥</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- SECCIÓN 5: CARACTERÍSTICAS DEL PRODUCTO -->
     <section class="section-caracteristicas" id="caracteristicas">
         <div class="container">
             <h2 class="section-title animate-on-scroll">¿Qué incluye un pallet más común?</h2>
-            
+
             <div class="caracteristicas-grid">
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Piezas nuevas con etiqueta</span>
                     </div>
-                    <img src="https://i.imgur.com/PigAkTv.jpg" alt="Marca 1" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/PigAkTv.jpg" alt="Marca 1" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Marcas premium (Calvin Klein, Nike, Levi's, Karl Lagerfeld, etc.)</span>
                     </div>
-                    <img src="https://i.imgur.com/kPLNjZe.jpg" alt="Marca 2" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/kPLNjZe.jpg" alt="Marca 2" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Mezcla equilibrada por tallas</span>
                     </div>
-                    <img src="https://i.imgur.com/cO9Xdwr.jpg" alt="Marca 3" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/cO9Xdwr.jpg" alt="Marca 3" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Cajas limpias y ordenadas</span>
                     </div>
-                    <img src="https://i.imgur.com/HxiVJiQ.jpg" alt="Marca 4" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/HxiVJiQ.jpg" alt="Marca 4" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Video previo de muestra</span>
                     </div>
-                    <img src="https://i.imgur.com/oxG9PJY.jpg" alt="Marca 5" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/oxG9PJY.jpg" alt="Marca 5" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Envío asegurado a toda la República mexicana</span>
                     </div>
-                    <img src="https://i.imgur.com/b3o6WYI.jpg" alt="Marca 6" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/b3o6WYI.jpg" alt="Marca 6" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
                 <div class="caracteristica-item animate-on-scroll">
                     <div class="caracteristica-header">
                         <span class="check-icon">✅</span>
                         <span>Opciones de 25, 50, 100, 200 y 450+ piezas</span>
                     </div>
-                    <img src="https://i.imgur.com/P18NOqM.jpg" alt="Marca 7" class="caracteristica-brand" loading="lazy">
+                    <img src="https://i.imgur.com/P18NOqM.jpg" alt="Marca 7" class="caracteristica-brand"
+                        loading="lazy">
                 </div>
             </div>
         </div>
@@ -286,7 +510,7 @@
     <section class="section-oferta" id="oferta">
         <div class="container">
             <h2 class="section-title-white animate-on-scroll">ROPA DE MAYOREO COSTCO DE ESTADOS UNIDOS</h2>
-            
+
             <div class="pricing-grid">
                 <div class="pricing-card animate-on-scroll">
                     <div class="pricing-header">
@@ -297,7 +521,8 @@
                     <div class="pricing-shipping">con envío gratis</div>
                     <a href="#" class="cta-button cta-whatsapp cta-whatsapp-green" id="ctaOferta1">
                         <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                         </svg>
                         Pedir Este Paquete
                     </a>
@@ -313,7 +538,8 @@
                     <div class="pricing-shipping">con envío gratis</div>
                     <a href="#" class="cta-button cta-whatsapp cta-whatsapp-green" id="ctaOferta5">
                         <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                         </svg>
                         Pedir Este Paquete
                     </a>
@@ -328,12 +554,13 @@
                     <div class="pricing-shipping">+ envío</div>
                     <a href="#" class="cta-button cta-whatsapp cta-whatsapp-green" id="ctaOferta2">
                         <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                         </svg>
                         Pedir Este Paquete
                     </a>
                 </div>
-                
+
                 <div class="pricing-card pricing-featured animate-on-scroll">
                     <div class="pricing-badge">MÁS POPULAR</div>
                     <div class="pricing-header">
@@ -344,12 +571,13 @@
                     <div class="pricing-shipping">con envío gratis</div>
                     <a href="#" class="cta-button cta-whatsapp cta-whatsapp-green" id="ctaOferta3">
                         <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                         </svg>
                         Pedir Este Paquete
                     </a>
                 </div>
-                
+
                 <div class="pricing-card animate-on-scroll">
                     <div class="pricing-header">
                         <div class="pricing-pieces">200 piezas</div>
@@ -359,13 +587,14 @@
                     <div class="pricing-shipping">con envío gratis</div>
                     <a href="#" class="cta-button cta-whatsapp cta-whatsapp-green" id="ctaOferta4">
                         <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                         </svg>
                         Pedir Este Paquete
                     </a>
                 </div>
             </div>
-            
+
             <div class="oferta-bonus animate-on-scroll">
                 <h3 class="bonus-title">🎁 BONOS INCLUIDOS:</h3>
                 <div class="bonus-grid">
@@ -394,7 +623,7 @@
     <section class="section-faq" id="faq">
         <div class="container">
             <h2 class="section-title animate-on-scroll">Preguntas Frecuentes</h2>
-            
+
             <div class="faq-container">
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
@@ -406,7 +635,7 @@
                         <p>Sí, piezas nuevas con etiqueta y de marcas reales.</p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
                         <span class="faq-number">2.</span>
@@ -417,7 +646,7 @@
                         <p>Tenemos pallets desde 25 y 50 piezas.</p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
                         <span class="faq-number">3.</span>
@@ -428,7 +657,7 @@
                         <p>Sí, a cualquier estado.</p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
                         <span class="faq-number">4.</span>
@@ -439,7 +668,7 @@
                         <p>Sí, con el 30% en preventa.</p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
                         <span class="faq-number">5.</span>
@@ -451,7 +680,7 @@
                         <p><strong>NO Para:</strong> Quien busca ropa usada o súper barata pero de baja calidad.</p>
                     </div>
                 </div>
-                
+
                 <div class="faq-item animate-on-scroll">
                     <div class="faq-question">
                         <span class="faq-number">6.</span>
@@ -471,11 +700,13 @@
         <div class="container">
             <div class="cierre-content animate-on-scroll">
                 <h2 class="cierre-title">Pallets Premium no solo vende ropa:</h2>
-                <p class="cierre-subtitle">conecta tu negocio con oportunidades reales, calidad tangible y un camino directo a más ingresos.</p>
-                
+                <p class="cierre-subtitle">conecta tu negocio con oportunidades reales, calidad tangible y un camino
+                    directo a más ingresos.</p>
+
                 <a href="#" class="cta-button cta-primary cta-whatsapp" id="ctaCierre">
                     <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                     </svg>
                     🔥 HAZ TU PEDIDO AHORA
                 </a>
@@ -499,6 +730,12 @@
 
     <!-- Floating CTA Button (sticky para mobile) -->
     <div class="floating-cta">
+        <a href="https://mpago.la/1YkTuey" target="_blank" rel="noopener noreferrer" class="floating-promo"
+            id="ctaPromo">
+            <img src="sudadera-promo.jpg.jpeg" alt="Promoción Sudadera Essentials" class="promo-img"
+                id="promoImgPlaceholder">
+            <span class="promo-badge">¡OFERTA!</span>
+        </a>
         <a href="#" class="cta-button cta-floating cta-whatsapp" id="ctaFloating">
             🔥 QUIERO MI PALLET
         </a>
@@ -506,5 +743,5 @@
 
     <script src="script.js"></script>
 </body>
-</html>
 
+</html>
